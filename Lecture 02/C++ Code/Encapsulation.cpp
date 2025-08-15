@@ -38,6 +38,7 @@ public:
         tyreCompany = "MRF";
     }
 
+    // getters and setters
     int getSpeed() {
         return currentSpeed;
     }
